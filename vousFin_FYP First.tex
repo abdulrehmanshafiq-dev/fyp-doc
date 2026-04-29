@@ -1,0 +1,295 @@
+\documentclass[12pt,a4paper]{report}
+
+% Packages
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{tocloft}
+\usepackage{titlesec}
+
+% Page layout
+\geometry{margin=1in}
+\onehalfspacing
+
+% Chapter/section formatting similar to sample
+\titleformat{\chapter}{\normalfont\Large\bfseries}{\thechapter}{1em}{}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{1em}{}
+
+% Convenience commands
+\newcommand{\gculogo}{gcu-logo} % replace with actual filename of the GCU crest
+
+\begin{document}
+
+%--------------------------------------------------
+% Title Page 1
+%--------------------------------------------------
+\pagenumbering{gobble}
+
+\begin{titlepage}
+  \begin{center}
+    \vspace*{2cm}
+    {\Large \textbf{vousFin -- Your own Personal Smart Accountant\\[4pt] Web-Based Software with ML \& AI Integration}}\\[2cm]
+
+    \includegraphics[width=0.28\textwidth]{\gculogo}\\[2cm]
+
+    \begin{tabular}{@{}ll}
+      Submitted by & Muhammad Uzair \\[-2pt]
+                   & 0226-BSCS-22 \\[4pt]
+                   & Abdul Rehman Shafiq \\[-2pt]
+                   & 0224-BSCS-22 \\[4pt]
+                   & Ahmed Hassan \\[-2pt]
+                   & 0221-BSCS-22 \\[12pt]
+      Roll No      & 0226-BSCS-22, 0224-BSCS-22, 0221-BSCS-22 \\[8pt]
+      Session      & 2022--2026 \\[8pt]
+      Supervised by & Dr. {\rule{4cm}{0.15mm}}\\[-2pt]
+                    & (Supervisor Name)\\
+    \end{tabular}\\[2.5cm]
+
+    BS(HONS)\\[2pt]
+    IN\\[2pt]
+    COMPUTER SCIENCE\\[1cm]
+
+    DEPARTMENT OF COMPUTER SCIENCE\\[2pt]
+    GC UNIVERSITY LAHORE
+  \end{center}
+\end{titlepage}
+
+%--------------------------------------------------
+% Title Page 2 (Submission statement)
+%--------------------------------------------------
+\begin{titlepage}
+  \begin{center}
+    \vspace*{3cm}
+    {\Large \textbf{vousFin -- Your own Personal Smart Accountant\\[4pt] Web-Based Software with ML \& AI Integration}}\\[2cm]
+
+    Submitted to GC University Lahore in partial fulfillment\\[4pt]
+    of the requirements for the award of degree of\\[0.5cm]
+
+    {\Large BS(HONS)}\\[2pt]
+    IN\\[2pt]
+    {\Large COMPUTER SCIENCE}\\[1.5cm]
+
+    \begin{tabular}{@{}ll}
+      Submitted by & Muhammad Uzair \\[-2pt]
+                   & 0226-BSCS-22 \\[4pt]
+                   & Abdul Rehman Shafiq \\[-2pt]
+                   & 0224-BSCS-22 \\[4pt]
+                   & Ahmed Hassan \\[-2pt]
+                   & 0221-BSCS-22 \\[10pt]
+      Session      & 2022--2026 \\[8pt]
+      Supervised by & Dr. {\rule{4cm}{0.15mm}}\\[-2pt]
+                    & (Supervisor Name)\\
+    \end{tabular}\\[2cm]
+
+    DEPARTMENT OF COMPUTER SCIENCE\\[2pt]
+    GC UNIVERSITY LAHORE
+  \end{center}
+\end{titlepage}
+
+%--------------------------------------------------
+% Declaration
+%--------------------------------------------------
+\cleardoublepage
+\pagenumbering{roman}
+
+\chapter*{Declaration}
+We, Muhammad Uzair, Abdul Rehman Shafiq and Ahmed Hassan, students of BS(Hons) in the subject of Computer Science session 2022--2026, hereby declare that the matter printed in this thesis titled, \textbf{vousFin -- Your own Personal Smart Accountant Web-Based Software with ML \& AI Integration} is our own work and has not been printed, published and submitted as research work, thesis or publication in any form in any University, Research Institution etc. in Pakistan or abroad.
+
+\vspace{2cm}
+\noindent Date:\rule{3cm}{0.15mm}\hfill Signatures of Deponents\par
+
+\clearpage
+
+%--------------------------------------------------
+% Research Completion Certificate
+%--------------------------------------------------
+\chapter*{Research Completion Certificate}
+It is certified that the research work contained in this thesis titled \textbf{vousFin -- Your own Personal Smart Accountant Web-Based Software with ML \& AI Integration} has been carried out by Muhammad Uzair, Abdul Rehman Shafiq and Ahmed Hassan having Roll Numbers 0226-BSCS-22, 0224-BSCS-22 and 0221-BSCS-22 respectively under my supervision.
+
+\vspace{2cm}
+\noindent\rule{5cm}{0.15mm}\\
+Dr. {\rule{4cm}{0.15mm}}\\
+Associate Professor\\[1cm]
+Date: \rule{3cm}{0.15mm}\\[2cm]
+Submitted Through\\[1.5cm]
+\rule{6cm}{0.15mm} \hfill \rule{6cm}{0.15mm}\\
+Prof. Dr. Muhammad Waqas Anwar \hfill Controller of Examination\\
+Chairperson\\
+Department of Computer Science\\
+GC University Lahore\\
+
+\clearpage
+
+%--------------------------------------------------
+% Acknowledgements
+%--------------------------------------------------
+\chapter*{Acknowledgements}
+We are grateful to the Almighty Allah, Who blessed us with health, wisdom, knowledge, and the opportunity to complete this work. We offer our humblest thanks to the Holy Prophet Muhammad (Peace be upon him), the most perfect and excellent among all who have ever lived on the surface of the earth.
+
+The research work embodied in this thesis was accomplished under the able guidance and supervision of our supervisor, whose moral encouragement, skillful guidance, constructive criticism, and valuable advice have been a constant source of motivation throughout this project.
+
+We also express our heartfelt gratitude to our beloved parents, whose constant support, prayers, and encouragement have been the foundation of our success. Our friends and fellow students also deserve our sincere thanks for their cooperation and motivation throughout this journey.
+
+\clearpage
+
+%--------------------------------------------------
+% Dedication
+%--------------------------------------------------
+\chapter*{Dedication}
+This research work is dedicated to our families and our honorable supervisor, whose unwavering support and guidance made this project possible. We also dedicate this work to every entrepreneur and professional striving to leverage technology in order to improve financial management, efficiency and productivity in the modern digital landscape.
+
+\clearpage
+
+%--------------------------------------------------
+% Abstract
+%--------------------------------------------------
+\chapter*{Abstract}
+In today’s competitive business environment, small and medium-sized enterprises (SMEs) and freelancers often struggle to manage their finances effectively due to limited accounting expertise, time constraints and the complexity of existing software solutions. This project presents the design and development of \textbf{vousFin}, a cloud-based web application that acts as a \emph{personal smart accountant} for non-accountant business owners. The system combines a traditional double-entry accounting engine with an AI-powered assistant and machine learning models to automate financial record keeping, reporting and decision support.
+
+vousFin enables users to record daily transactions in simple natural language or via structured forms and file uploads, which are automatically transformed into debit and credit entries following the accounting cycle. The platform generates standard financial statements, including income statement, balance sheet and cash flow statement, as well as dashboards that visualize revenue trends, expenses and profitability. An integrated AI assistant, built using large language models and retrieval-augmented generation (RAG), allows users to ask conversational questions such as “What was my profit last month?” or “Which expense category increased the most this quarter?” and receive context-aware explanations and recommendations.
+
+In addition, the system incorporates machine learning modules for time-series forecasting of cash flows and anomaly detection on transactions, helping users anticipate future financial conditions and identify unusual or potentially erroneous entries. Implemented using the MERN stack with MongoDB Atlas, Express.js, React.js and Node.js, and integrated with vector databases and LLM APIs, vousFin aims to provide an accessible, secure and scalable accounting solution tailored to the needs of Pakistani SMEs and freelancers.
+
+\clearpage
+
+%--------------------------------------------------
+% Contents, List of Tables, List of Figures
+%--------------------------------------------------
+\tableofcontents
+\clearpage
+\listoftables
+\clearpage
+\listoffigures
+\clearpage
+
+%--------------------------------------------------
+% Main Matter
+%--------------------------------------------------
+\pagenumbering{arabic}
+
+%============================= Chapter 1 =============================
+\chapter{Introduction}
+
+\section{Introduction}
+Small and medium-sized enterprises (SMEs), micro businesses and freelancers form a significant part of the Pakistani economy, yet many of them rely on manual bookkeeping or ad-hoc spreadsheets to manage their finances. This often results in incomplete records, errors and a lack of timely insight into business performance. vousFin is conceived as a modern, cloud-based accounting platform that acts as a personal smart accountant, helping such users to manage income, expenses and financial statements with minimal friction.
+
+\section{Background}
+Traditional accounting software is frequently perceived as complex, expensive and targeted at larger organizations with dedicated finance staff. Many local shopkeepers and service providers either avoid digital tools altogether or use generic ledger apps that do not provide deeper analysis or forecasting. Recent advances in web technologies, cloud computing, vector databases and large language models make it possible to build AI-augmented systems that understand natural language, learn from historical financial data and provide personalized insights to non-technical users.
+
+\section{Project Objectives}
+The main objectives of this project are:
+\begin{itemize}
+  \item To design and develop a web-based accounting system that enables SMEs and freelancers to record and manage financial transactions without requiring formal accounting knowledge.
+  \item To implement a robust double-entry accounting engine that generates ledgers, trial balances and core financial statements.
+  \item To integrate an AI assistant capable of understanding user queries in natural language and answering questions about financial performance, cash flow and profitability.
+  \item To employ machine learning techniques for forecasting income and expenses and detecting anomalous or suspicious transactions.
+  \item To ensure that the system is secure, scalable and accessible from any device through a modern, responsive web interface.
+\end{itemize}
+
+\section{Project Overview}
+At a high level, vousFin is built on the MERN stack and deployed as a multi-tier cloud application. Users interact with the system through a React-based frontend where they can add transactions, view dashboards and chat with the AI assistant. The backend, implemented in Node.js and Express.js, exposes REST APIs for authentication, transaction management and report generation. MongoDB Atlas stores transactional data, account definitions, ledgers and chat history, while a vector database manages document and transaction embeddings for RAG-based retrieval. External LLM APIs and Python-based ML services provide advanced reasoning, forecasting and anomaly detection.
+
+\section{Assumptions and Limitations}
+Key assumptions include reliable internet connectivity for end users, availability of cloud infrastructure for hosting the application and access to suitable financial datasets for training and validating forecasting and anomaly detection models. The initial scope is focused on small businesses and freelancers rather than large enterprises with complex multi-branch structures. Integration with local tax regulations and third-party systems such as banks or payment gateways is considered future work.
+
+\section{Problem Statement}
+Non-accountant business owners lack accessible tools that not only record financial data but also explain and interpret it in simple terms. Existing solutions either provide limited bookkeeping functionality or require professional expertise to operate. The problem addressed in this project is to design and implement a web-based system that automates the accounting cycle, offers intuitive data entry and delivers AI-driven insights, thereby enabling SMEs and freelancers to make informed financial decisions.
+
+\section{Literature Review}
+This section will summarize relevant work in the areas of small business accounting software, cloud-based financial platforms, AI-powered financial advisory systems, time-series forecasting for cash flows and anomaly detection in transactional data. The literature review will highlight current trends, common challenges and gaps that vousFin aims to address.
+
+%============================= Chapter 2 =============================
+\chapter{Requirement Specification}
+
+\section{Requirement Specifications}
+This chapter details the functional and non-functional requirements of vousFin, derived from stakeholder interviews, analysis of existing solutions and the project vision.
+
+\section{Functional Requirements}
+The core functional requirements include, but are not limited to:
+\begin{itemize}
+  \item User registration, secure login and role-based access control (e.g., Admin, Accountant, Staff).
+  \item Creation, editing and deletion of financial transactions, including support for credit and debit entries.
+  \item Automatic classification of transactions into appropriate accounts using rules and AI-assisted interpretation.
+  \item Generation and management of invoices.
+  \item Maintenance of digital ledgers and viewing of transaction history.
+  \item Generation of income statements, balance sheets and cash flow statements for configurable periods.
+  \item Display of a summary dashboard with charts for daily, monthly and yearly overviews.
+  \item AI assistant for answering accounting and business queries based on the user’s own data.
+  \item Forecasting of future income and expenses using ML models.
+  \item Export of reports and invoices to PDF and support for basic search and filtering.
+\end{itemize}
+
+\section{Non-Functional Requirements}
+Non-functional requirements address the quality attributes of the system, including:
+\begin{itemize}
+  \item \textbf{Performance}: API calls should typically complete within acceptable latency bounds for interactive use.
+  \item \textbf{Reliability and Availability}: The system should be available to users with minimal downtime, with proper backup and recovery mechanisms.
+  \item \textbf{Scalability}: The architecture should support increasing numbers of users and data volumes.
+  \item \textbf{Security}: Data must be encrypted in transit and at rest, with secure password storage and protection of API keys.
+  \item \textbf{Usability}: The user interface should be intuitive and usable even by individuals without accounting backgrounds.
+  \item \textbf{Maintainability}: The codebase should follow modular, well-documented design practices to support future enhancements.
+\end{itemize}
+
+\section{Use Case Descriptions}
+This section will describe key use cases such as registering a new business, recording daily transactions, generating financial statements, interacting with the AI assistant and reviewing anomaly alerts. Use case diagrams and textual descriptions will be provided to capture actor interactions and system responsibilities.
+
+%============================= Chapter 3 =============================
+\chapter{Project Design}
+
+\section{Methodology}
+The project follows an iterative, incremental development methodology. Early iterations focus on establishing the core accounting engine and database schema, followed by frontend development, AI assistant integration and finally ML-based forecasting and anomaly detection. Each iteration includes planning, design, implementation, testing and review activities.
+
+\section{Architecture Overview}
+The architecture of vousFin is organized into distinct layers:
+\begin{itemize}
+  \item \textbf{Presentation Layer}: React.js single-page application providing forms, dashboards and chat interface.
+  \item \textbf{Application Layer}: Node.js and Express.js services handling business logic, authentication and integration with AI/ML services.
+  \item \textbf{AI/ML Layer}: LLM-based services orchestrated via LangChain.js and Python-based microservices implementing LSTM forecasting and Isolation Forest anomaly detection.
+  \item \textbf{Data Layer}: MongoDB Atlas for transactional data and vector database for semantic search and retrieval.
+\end{itemize}
+
+System architecture diagrams, deployment diagrams and data flow diagrams will be included in this chapter to illustrate how components interact.
+
+\section{Design Description}
+This section will elaborate on the design of major modules, such as the accounting engine, transaction classification pipeline, report generator, AI assistant and ML services. Class diagrams, API specifications and database schema descriptions will be provided to document the design decisions.
+
+%============================= Chapter 4 =============================
+\chapter{Implementation and Evaluation}
+
+\section{Design Strategy}
+Implementation prioritizes delivering a stable core accounting system before introducing AI and ML features. The backend is developed using modular Express routers and controllers, while the frontend uses React components with state management for forms and dashboards. Integration with external LLM APIs and vector databases is encapsulated in dedicated service modules.
+
+\section{Tools and Technologies Used}
+This section will describe the selected tools and technologies, including MongoDB Atlas, Express.js, React.js, Node.js, LangChain.js, chosen vector database solution, LLM providers (e.g., OpenAI, DeepSeek or Gemini) and Python libraries such as scikit-learn and deep learning frameworks used for ML models.
+
+\section{System Integration}
+Here the end-to-end flow of data will be explained, from user input through transaction processing, storage, AI reasoning, forecasting and visualization. Sequence diagrams and integration test scenarios will be documented.
+
+\section{Functional Testing}
+Test cases will be presented to verify that each functional requirement is met, including transaction entry, report generation, AI assistant responses and ML-based alerts. Where applicable, screenshots of the user interface and sample outputs will be provided.
+
+%============================= Chapter 5 =============================
+\chapter{Conclusion \& Future Work}
+
+\section{Conclusion}
+This section will summarize the achievements of the project, highlighting how vousFin addresses the identified problem by providing an AI-augmented, web-based accounting solution for SMEs and freelancers.
+
+\section{Future Work}
+Potential future enhancements include deeper integration with local tax regulations, bank and payment gateway integrations, mobile applications, support for multi-branch organizations and more advanced analytics such as profitability by product line or geographic region.
+
+%============================= Appendix =============================
+\appendix
+
+\chapter{Sample Data Structures}
+This appendix can include example database collections, JSON schemas or configuration snippets used in the implementation of vousFin.
+
+%============================= Bibliography =============================
+\begin{thebibliography}{9}
+\bibitem{accounting-software}
+Relevant books, research papers and online resources on accounting systems, cloud platforms and AI in finance will be cited here using an appropriate bibliography style.
+\end{thebibliography}
+
+\end{document}
